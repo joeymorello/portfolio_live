@@ -2,18 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Egg</title>
+    <title>Interactive Projection-Mapped Egg Prototype | Joey Morello</title>
+    <meta name="description" content="Prototype for an interactive 4 ft projection-mapped egg with fisheye projection mapping, IR hand tracking, TOF room sensing and haptic feedback, built in TouchDesigner.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/interactive-egg.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Interactive Projection-Mapped Egg Prototype | Joey Morello">
+    <meta property="og:description" content="Prototype for an interactive 4 ft projection-mapped egg with fisheye projection mapping, IR hand tracking, TOF room sensing and haptic feedback, built in TouchDesigner.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/interactive-egg.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/interactive-egg.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Interactive Egg Prototype">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Interactive Egg Prototype",
+                "headline": "Interactive Projection-Mapped Egg Prototype",
+                "description": "Prototype for an interactive 4 ft projection-mapped egg with fisheye projection mapping, IR hand tracking, TOF room sensing and haptic feedback, built in TouchDesigner.",
+                "url": "https://www.joeymorello.com/html/project_pages/interactive-egg.html",
+                "image": "https://www.joeymorello.com/assets/og/interactive-egg.jpg",
+                "dateCreated": "2024",
+                "genre": "Interactive Sculpture",
+                "keywords": "Interactive Sculpture, TouchDesigner, Arduino, fisheye projection mapping, IR hand tracking, TOF depth sensors, haptic feedback",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Interactive Egg Prototype",
+                        "item": "https://www.joeymorello.com/html/project_pages/interactive-egg.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>Interactive Egg</h1>
+            <h1>Interactive Egg Prototype</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,32 +93,50 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Lead Software Developer</p>
-                        <p>TOOLS:<br />TouchDesigner, Arduino</p>
-                        <br>
-                        <p>2024</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Lead Software Developer</dd></div>
+                            <div><dt>Tools</dt><dd>TouchDesigner, Arduino, fisheye IR camera, TOF depth sensors, bass shakers</dd></div>
+                            <div><dt>Year</dt><dd>2024</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>
-							This is a prototype for an interactive projection mapped egg sculpture. 
-							I was tasked with building the core functionality and exploring how content can be created and presented on the sculpture. 
-							I handled projection mapping the egg and creating IR based touch point blob tracking with touch point haptic feedback for interactions on the surface of the egg. 
-							I also created a TOF sensor array for room scale people tracking around the sculpture.
-						</p>
+                        <p>I built the software that turned a large plastic egg into an interactive experience. The prototype combines fisheye projection mapping, infrared hand tracking, room-scale people sensing, and haptic feedback, all running in a single TouchDesigner pipeline. Once each system was working, I spent time experimenting with content and interactions to explore what the setup could do.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/interactive-egg/posters/Interactive-Egg-Prototype_comp.jpg">
                     <source src="../../assets/project_assets/interactive-egg/Interactive-Egg-Prototype_comp.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
+
+                <section class="steps" aria-labelledby="how-it-works">
+                    <h2 class="steps__title" id="how-it-works">How It Works</h2>
+                    <ol class="steps__list">
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">+</span>
+                            <p>A TouchDesigner pipeline takes ordinary 2D video and warps it into a fisheye projection mapped to the inside of the egg. The result is a seamless image that wraps the entire interior surface.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">++</span>
+                            <p>A fisheye IR camera inside the egg feeds into a blob-tracking system that maps the camera's distorted view onto the egg's surface coordinates, turning the shell into a touch surface. An array of TOF depth sensors positioned around the egg stream depth data from Arduino to TouchDesigner, where it's rendered as a low-res depth image and blob-tracked for people sensing.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">+++</span>
+                            <p>Four bass shakers are mounted at each quadrant of the egg. When the hand-tracking system registers a touch in a quadrant, the corresponding shaker fires, so a vibration follows your hands as you move them across the surface.</p>
+                        </li>
+                    </ol>
+                </section>
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/msi-hcsc.html">Next: Henry Crown Space Center &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

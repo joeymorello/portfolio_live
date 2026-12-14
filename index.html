@@ -1,196 +1,450 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joey Morello – Creative Technologist &amp; Interactive Developer, Chicago</title>
+    <meta name="description" content="Joey Morello is a Chicago-based creative software engineer building interactive installations, projection mapping, AR and real-time immersive experiences for brands, museums and artists.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Joey Morello – Creative Technologist &amp; Interactive Developer, Chicago">
+    <meta property="og:description" content="Joey Morello is a Chicago-based creative software engineer building interactive installations, projection mapping, AR and real-time immersive experiences for brands, museums and artists.">
+    <meta property="og:url" content="https://www.joeymorello.com/">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Joey Morello – Creative Software Engineer, Chicago">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
+
+    <link rel="stylesheet" href="./css/global.css">
+    <link rel="stylesheet" href="./css/landing.css">
+
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
-
         gtag('config', 'G-5N33TMBQJ9');
     </script>
 
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Joey Morello || Portfolio</title>
-
-    <link rel="stylesheet" href="./css/global.css">
-    <link rel="stylesheet" href="./css/landing.css">
-
-	<style> 
-		canvas {
-			display: block;
-			position: absolute;
-			top: 0;
-			left: 0;
-			z-index: -1;
-		}
-	</style>
-
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/",
+                "jobTitle": "Creative Software Engineer",
+                "description": "Joey Morello is a Chicago-based creative software engineer building interactive installations, projection mapping, AR and real-time immersive experiences for brands, museums and artists.",
+                "image": "https://www.joeymorello.com/assets/og/home.jpg",
+                "email": "mailto:joeymorello.work@gmail.com",
+                "address": {
+                    "@type": "PostalAddress",
+                    "addressLocality": "Chicago",
+                    "addressRegion": "IL",
+                    "addressCountry": "US"
+                },
+                "sameAs": [
+                    "https://www.linkedin.com/in/joey-morello",
+                    "https://www.instagram.com/j.o.e.y.y.o.e.j/"
+                ],
+                "knowsAbout": [
+                    "Creative technology",
+                    "Interactive installations",
+                    "Immersive experiences",
+                    "Experiential marketing",
+                    "Projection mapping",
+                    "Augmented reality",
+                    "WebAR",
+                    "Real-time 3D",
+                    "Generative AI visuals",
+                    "Physical computing",
+                    "Laser shows",
+                    "Holographic displays",
+                    "Museum exhibits",
+                    "TouchDesigner",
+                    "Unreal Engine",
+                    "Three.js",
+                    "Arduino",
+                    "JavaScript",
+                    "Python",
+                    "Node.js"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.joeymorello.com/#website",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/",
+                "publisher": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "ItemList",
+                "name": "Selected work",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "url": "https://www.joeymorello.com/html/project_pages/nike-boston.html",
+                        "name": "Nike – Robotic Shoe Displays"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "url": "https://www.joeymorello.com/html/project_pages/walmart-museum.html",
+                        "name": "Walmart Museum Video Booth"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "url": "https://www.joeymorello.com/html/project_pages/bridgescape.html",
+                        "name": "3D Visualization Tool"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "url": "https://www.joeymorello.com/html/project_pages/converse-projection.html",
+                        "name": "Converse – Projection Mapping"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 5,
+                        "url": "https://www.joeymorello.com/html/project_pages/shedd-periscopes.html",
+                        "name": "Shedd Aquarium – Periscopes"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 6,
+                        "url": "https://www.joeymorello.com/html/project_pages/interactive-egg.html",
+                        "name": "Interactive Egg Prototype"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 7,
+                        "url": "https://www.joeymorello.com/html/project_pages/msi-hcsc.html",
+                        "name": "Henry Crown Space Center"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 8,
+                        "url": "https://www.joeymorello.com/html/project_pages/oasis.html",
+                        "name": "Sara Shakeel – Oasis 2.0"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 9,
+                        "url": "https://www.joeymorello.com/html/project_pages/sofi.html",
+                        "name": "SoFi Stadium Photo Experience"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 10,
+                        "url": "https://www.joeymorello.com/html/project_pages/avondale-ar.html",
+                        "name": "Avondale AR Mural"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 11,
+                        "url": "https://www.joeymorello.com/html/project_pages/fanta.html",
+                        "name": "Fanta – #WhatTheFanta Game & AR Filter"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 12,
+                        "url": "https://www.joeymorello.com/html/project_pages/doritos.html",
+                        "name": "Doritos – Triangle Tracker"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 13,
+                        "url": "https://www.joeymorello.com/html/project_pages/hologram.html",
+                        "name": "Interactive Holographic Kiosks"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 14,
+                        "url": "https://www.joeymorello.com/html/project_pages/boeing.html",
+                        "name": "Boeing Message Board"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 15,
+                        "url": "https://www.joeymorello.com/html/project_pages/abb.html",
+                        "name": "ABB – Virtual Experience"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 16,
+                        "url": "https://www.joeymorello.com/html/project_pages/blizzcon.html",
+                        "name": "BlizzCon – Virtual Art Gallery"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 17,
+                        "url": "https://www.joeymorello.com/html/demo_pages/ai-video-wall.html",
+                        "name": "Real-Time Interactive AI Visuals"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 18,
+                        "url": "https://www.joeymorello.com/html/demo_pages/rotating-monitor.html",
+                        "name": "Interactive Rotating Monitor"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 19,
+                        "url": "https://www.joeymorello.com/html/demo_pages/floor-projection.html",
+                        "name": "Interactive Floor Projection"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 20,
+                        "url": "https://www.joeymorello.com/html/demo_pages/virtual-performer.html",
+                        "name": "Virtual Performer"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 21,
+                        "url": "https://www.joeymorello.com/html/demo_pages/laser-curtain.html",
+                        "name": "Interactive Laser Curtain"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 22,
+                        "url": "https://www.joeymorello.com/html/demo_pages/gglass-draw.html",
+                        "name": "G-Glass Drawing App"
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
-    <div class="main_container" id="main_container">
-            <div class="landing_container">
-                <h1 class="header_text shadow-text">Joey Morello</h1>
-                <h3 class="header_text">Creative Engineer || Chicago</h3>
-
-                <div class="socials_container">
-                    <a target="_blank" href="https://instagram.com/j.o.e.y.y.o.e.j?igshid=YmMyMTA2M2Y=">Instagram</a>
-                    <a target="_blank" href="https://www.linkedin.com/in/joey-morello">Linkedin</a>
+    <main class="main_container" id="main_container">
+            <header class="landing_container">
+                <div class="landing_hero">
+                    <h1 class="header_text wordmark" aria-label="Joey Morello">
+                        <span class="wordmark__line" aria-hidden="true"><span>J</span><span>O</span><span>E</span><span>Y</span></span>
+                        <span class="wordmark__line" aria-hidden="true"><span>M</span><span>O</span><span>R</span><span>E</span><span>L</span><span>L</span><span>O</span></span>
+                    </h1>
+                    <p class="landing_intro label">
+                        <span>Creative Software Engineer</span>
+                        <span>Chicago</span>
+                    </p>
                 </div>
-            </div>
 
-            <div class="client_projects_container">
-                <h2 class="header_text shadow-text">Client Work</h2>
+                <nav class="socials_container label" aria-label="Contact and social">
+                    <a href="mailto:joeymorello.work@gmail.com">Email</a>
+                    <a target="_blank" rel="noopener noreferrer me" href="https://www.linkedin.com/in/joey-morello">LinkedIn</a>
+                    <a target="_blank" rel="noopener noreferrer me" href="https://www.instagram.com/j.o.e.y.y.o.e.j/">Instagram</a>
+                </nav>
+            </header>
+
+            <section class="client_projects_container" id="work" aria-labelledby="work-title">
+                <h2 class="header_text shadow-text" id="work-title">Selected Work</h2>
                 <ul>
-                    <li >
+                    <li>
                         <a href="/html/project_pages/nike-boston.html">
-                            <h3>Nike - Robotic Shoe Displays</h3>
-                            <diV style="background-image: url(assets/project_assets/nike-boston/nike-boston-thumb.JPG)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/nike-boston.jpg)"><img src="assets/thumbs/nike-boston.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Retail Installation / 2025</span>
+                            <h3>Nike – Robotic Shoe Displays</h3>
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
                         <a href="/html/project_pages/walmart-museum.html">
-                            <h3>Walmart Museum Videobooth</h3>
-                            <diV style="background-image: url(assets/project_assets/walmart/walmart_thumb.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/walmart-museum.jpg)"><img src="assets/thumbs/walmart-museum.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Museum Installation / 2025</span>
+                            <h3>Walmart Museum Video Booth</h3>
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
                         <a href="/html/project_pages/bridgescape.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/bridgescape.jpg)"><img src="assets/thumbs/bridgescape.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Real-Time 3D Experience / 2025</span>
                             <h3>3D Visualization Tool</h3>
-                            <diV style="background-image: url(assets/project_assets/bridgescape/IMG_4102.jpg)"></diV>
-                        </a> 
+                        </a>
                     </li>
 
-                    <li >
-                        <a href="/html/project_pages/interactive-egg.html">
-                            <h3>Interactive Egg Prototype</h3>
-                            <diV style="background-image: url(assets/project_assets/interactive-egg/egg-thumb.jpg)"></diV>
-                        </a> 
-                    </li>
-
-                    <li >
-                        <a href="/html/project_pages/shedd-periscopes.html">
-                            <h3>Shedd Aquarium Periscopes</h3>
-                            <diV style="background-image: url(assets/project_assets/shedd/shedd_thumb.jpg)"></diV>
-                        </a> 
-                    </li>
-
-                    <li >
+                    <li>
                         <a href="/html/project_pages/converse-projection.html">
-                            <h3>Converse Projection Mapping</h3>
-                            <diV style="background-image: url(assets/project_assets/converse-projection/converse-thumb.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/converse-projection.jpg)"><img src="assets/thumbs/converse-projection.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Projection Mapping / 2025</span>
+                            <h3>Converse – Projection Mapping</h3>
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
+                        <a href="/html/project_pages/shedd-periscopes.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/shedd-periscopes.jpg)"><img src="assets/thumbs/shedd-periscopes.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Aquarium Interactive / 2024</span>
+                            <h3>Shedd Aquarium – Periscopes</h3>
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="/html/project_pages/interactive-egg.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/interactive-egg.jpg)"><img src="assets/thumbs/interactive-egg.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Interactive Sculpture / 2024</span>
+                            <h3>Interactive Egg Prototype</h3>
+                        </a>
+                    </li>
+
+                    <li>
                         <a href="/html/project_pages/msi-hcsc.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/msi-hcsc.jpg)"><img src="assets/thumbs/msi-hcsc.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Museum Exhibit / 2024</span>
                             <h3>Henry Crown Space Center</h3>
-                            <diV style="background-image: url(assets/project_assets/msi-hcsp/images/dragon-interactive.jpg)"></diV>
-                        </a> 
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
                         <a href="/html/project_pages/oasis.html">
-                            <h3>Sara Shakeel - Oasis 2.0</h3>
-                            <diV style="background-image: url(assets/project_assets/oasis/images/oasis_main_path.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/oasis.jpg)"><img src="assets/thumbs/oasis.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Immersive Installation / 2023</span>
+                            <h3>Sara Shakeel – Oasis 2.0</h3>
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
                         <a href="/html/project_pages/sofi.html">
-                            <h3>Sofi Stadium Photo Experience</h3>
-                            <diV style="background-image: url(assets/project_assets/sofi/images/SoFi-AR-Kiosk-01.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/sofi.jpg)"><img src="assets/thumbs/sofi.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">AR Photo Kiosk / 2023</span>
+                            <h3>SoFi Stadium Photo Experience</h3>
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/avondale-ar.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/avondale-ar.jpg)"><img src="assets/thumbs/avondale-ar.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Augmented Reality / 2023</span>
                             <h3>Avondale AR Mural</h3>
-                            <diV style="background-image: url(assets/project_assets/avondale-ar-mural/images/Avondale3-3dscan.jpg)"></diV>
-                        </a> 
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/fanta.html">
-                            <h3>Fanta - #WhatTheFanta Web Game</h3>
-                            <diV style="background-image: url(assets/project_assets/fanta/images/fanta-screenshot.jfif)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/fanta.jpg)"><img src="assets/thumbs/fanta.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Web Game &amp; AR Filter / 2022</span>
+                            <h3>Fanta – #WhatTheFanta Game &amp; AR Filter</h3>
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/doritos.html">
-                            <h3>Doritos - Triangle Tracker</h3>
-                            <diV style="background-image: url(assets/project_assets/doritos/images/02-Memphis-02.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/doritos.jpg)"><img src="assets/thumbs/doritos.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Laser Show / 2022</span>
+                            <h3>Doritos – Triangle Tracker</h3>
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/hologram.html">
-                            <h3>Interactive Holograms</h3>
-                            <diV style="background-image: url(assets/project_assets/lfl/images/facehugger-hologram.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/hologram.jpg)"><img src="assets/thumbs/hologram.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Holographic Kiosk / 2021</span>
+                            <h3>Interactive Holographic Kiosks</h3>
+                        </a>
                     </li>
 
-                    <li >
+                    <li>
                         <a href="/html/project_pages/boeing.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/boeing.jpg)"><img src="assets/thumbs/boeing.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Web Application / 2021</span>
                             <h3>Boeing Message Board</h3>
-                            <diV style="background-image: url(assets/project_assets/boeing/boeing-thumb.jpg)"></diV>
-                        </a> 
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/abb.html">
-                            <h3>ABB - Virtual Experience</h3>
-                            <diV style="background-image: url(assets/project_assets/abb/images/abb.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/abb.jpg)"><img src="assets/thumbs/abb.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">3D Web Experience / 2020</span>
+                            <h3>ABB – Virtual Experience</h3>
+                        </a>
                     </li>
 
                     <li>
                         <a href="/html/project_pages/blizzcon.html">
-                            <h3>Blizzcon - Virtual Art Gallery</h3>
-                            <diV style="background-image: url(assets/project_assets/blizzcon/images/blizzcon-thumb.jpg)"></diV>
-                        </a> 
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/blizzcon.jpg)"><img src="assets/thumbs/blizzcon.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Virtual Gallery / 2020</span>
+                            <h3>BlizzCon – Virtual Art Gallery</h3>
+                        </a>
                     </li>
                 </ul>
-            </div>
+            </section>
 
-            <div class="client_projects_container">
-                <h2 class="header_text shadow-text">Demo Work</h2>
-                <ul>
+            <section class="client_projects_container demo_projects_container" id="demos" aria-labelledby="demos-title">
+                <h2 class="header_text shadow-text" id="demos-title">Demo Work</h2>
+                <ul class="demo_grid">
                     <li>
-                        <a href="/html/demo_pages/ai-video-wall.html">Interactive AI Visuals</a>
+                        <a href="/html/demo_pages/ai-video-wall.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/ai-video-wall.jpg)"><img src="assets/thumbs/ai-video-wall.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Generative AI / 2025</span>
+                            <h3>Real-Time Interactive AI Visuals</h3>
+                        </a>
                     </li>
+
                     <li>
-                        <a href="/html/demo_pages/rotating-monitor.html">Rotating Monitor</a>
+                        <a href="/html/demo_pages/rotating-monitor.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/rotating-monitor.jpg)"><img src="assets/thumbs/rotating-monitor.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Kinetic Display / 2024</span>
+                            <h3>Interactive Rotating Monitor</h3>
+                        </a>
                     </li>
+
                     <li>
-                        <a href="/html/demo_pages/floor-projection.html">Floor Projection</a>
+                        <a href="/html/demo_pages/floor-projection.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/floor-projection.jpg)"><img src="assets/thumbs/floor-projection.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Interactive Projection / 2024</span>
+                            <h3>Interactive Floor Projection</h3>
+                        </a>
                     </li>
+
                     <li>
-                        <a href="/html/demo_pages/virtual-performer.html">Virtual Performer</a>
+                        <a href="/html/demo_pages/virtual-performer.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/virtual-performer.jpg)"><img src="assets/thumbs/virtual-performer.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Live Performance / 2024</span>
+                            <h3>Virtual Performer</h3>
+                        </a>
                     </li>
+
                     <li>
-                        <a href="/html/demo_pages/laser-curtain.html">Laser Curtain</a>
+                        <a href="/html/demo_pages/laser-curtain.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/laser-curtain.jpg)"><img src="assets/thumbs/laser-curtain.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">Interactive Lasers / 2024</span>
+                            <h3>Interactive Laser Curtain</h3>
+                        </a>
                     </li>
+
                     <li>
-                        <a href="/html/demo_pages/gglass-draw.html">GGlass Drawing App</a>
-                    </li>
-                    <li>
-                        <a href="/html/demo_pages/ipad-wall.html">iPad Video Wall</a>
+                        <a href="/html/demo_pages/gglass-draw.html">
+                            <span class="thumb" style="--thumb: url(/assets/thumbs/gglass-draw.jpg)"><img src="assets/thumbs/gglass-draw.jpg" alt="" width="1200" height="800" loading="lazy" decoding="async"></span>
+                            <span class="project_card_meta label">LED Wall App / 2023</span>
+                            <h3>G-Glass Drawing App</h3>
+                        </a>
                     </li>
                 </ul>
-            </div>
+            </section>
 
-            <div class="client_projects_container">
-                <h2 class="header_text shadow-text">Contact</h2>
-                <a href="mailto:joeymorello.work@gmail.com">joeymorello.work@gmail.com</a>
-            </div>
-    </div>
+            <section class="client_projects_container" id="contact" aria-labelledby="contact-title">
+                <h2 class="header_text shadow-text" id="contact-title">Contact</h2>
+                <a class="section_link" href="mailto:joeymorello.work@gmail.com">joeymorello.work@gmail.com</a>
+            </section>
+    </main>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="./js/noise.js"></script>

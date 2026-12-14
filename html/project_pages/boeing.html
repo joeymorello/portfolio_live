@@ -2,12 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Boeing Message Board</title>
+    <title>Boeing Interactive Message Board | Joey Morello</title>
+    <meta name="description" content="A full-stack message board for thank-you notes to military service members, with submission, moderation and public display screens. Built with Vue.js, Node.js and SQL.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/boeing.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Boeing Interactive Message Board | Joey Morello">
+    <meta property="og:description" content="A full-stack message board for thank-you notes to military service members, with submission, moderation and public display screens. Built with Vue.js, Node.js and SQL.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/boeing.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/boeing.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Boeing Message Board">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Boeing Message Board",
+                "headline": "Boeing Interactive Message Board",
+                "description": "A full-stack message board for thank-you notes to military service members, with submission, moderation and public display screens. Built with Vue.js, Node.js and SQL.",
+                "url": "https://www.joeymorello.com/html/project_pages/boeing.html",
+                "image": "https://www.joeymorello.com/assets/og/boeing.jpg",
+                "dateCreated": "2021",
+                "genre": "Web Application",
+                "locationCreated": {
+                    "@type": "Place",
+                    "name": "Chicago, Illinois"
+                },
+                "keywords": "Web Application, HTML, CSS, JavaScript, Vue.js, Node.js, SQL",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Boeing Message Board",
+                        "item": "https://www.joeymorello.com/html/project_pages/boeing.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
@@ -21,35 +97,37 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Full Stack Software Developer</p>
-                        <p>TOOLS:<br />HTML, CSS, JavaScript, VueJS, NodeJS, SQL</p>
-                        <br>
-						<p>Chicago, IL</p>
-                        <p>2021</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Full-Stack Software Developer</dd></div>
+                            <div><dt>Tools</dt><dd>HTML, CSS, JavaScript, Vue.js, Node.js, SQL</dd></div>
+                            <div><dt>Location</dt><dd>Chicago, Illinois</dd></div>
+                            <div><dt>Year</dt><dd>2021</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>
-							The Boeing Message Board allowed users to submit a message thanking military service members. The app included screens for
- message submission, message approval, and message display.
-						</p>
+                        <p>A message board where people could post thank-you messages to military service members. The app had three parts: a submission screen, a moderation screen for approving messages, and a public display. I worked across the full stack, from the Vue.js front end to the Node.js and SQL back end.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/boeing/posters/boeing-message-board-web.jpg">
                     <source src="../../assets/project_assets/boeing/boeing-message-board-web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
 				<h2>Message Approval Screen</h2>
 
-				<img src="../../assets/project_assets/boeing/approve-message.jpg" > 
+				<img src="../../assets/project_assets/boeing/approve-message.jpg" alt="Boeing Message Board moderation and message-approval interface" loading="lazy" decoding="async">
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/abb.html">Next: ABB – Virtual Experience &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>
