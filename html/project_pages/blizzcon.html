@@ -2,18 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blizzcon Digital Art Gallery</title>
+    <title>BlizzCon 2020 Virtual Art Gallery | Joey Morello</title>
+    <meta name="description" content="A mobile-first virtual art gallery built in React for BlizzCon's 2020 online event, with front-end development led by Joey Morello.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/blizzcon.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="BlizzCon 2020 Virtual Art Gallery | Joey Morello">
+    <meta property="og:description" content="A mobile-first virtual art gallery built in React for BlizzCon's 2020 online event, with front-end development led by Joey Morello.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/blizzcon.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/blizzcon.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="BlizzCon – Virtual Art Gallery">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "BlizzCon – Virtual Art Gallery",
+                "headline": "BlizzCon 2020 Virtual Art Gallery",
+                "description": "A mobile-first virtual art gallery built in React for BlizzCon's 2020 online event, with front-end development led by Joey Morello.",
+                "url": "https://www.joeymorello.com/html/project_pages/blizzcon.html",
+                "image": "https://www.joeymorello.com/assets/og/blizzcon.jpg",
+                "dateCreated": "2020",
+                "genre": "Virtual Gallery",
+                "keywords": "Virtual Gallery, React",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "BlizzCon – Virtual Art Gallery",
+                        "item": "https://www.joeymorello.com/html/project_pages/blizzcon.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>Blizzcon Digital Art Gallery</h1>
+            <h1>BlizzCon – Virtual Art Gallery</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,29 +93,32 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Lead Frontend Developer</p>
-                        <p>TOOLS:<br />ReactJS</p>
-                        <br>
-                        <p>2020</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Lead Front-End Developer</dd></div>
+                            <div><dt>Tools</dt><dd>ReactJS</dd></div>
+                            <div><dt>Year</dt><dd>2020</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>
-							Working for M1 Interactive, I created this mobile first virtual art gallery for the 2020 Blizzcon Online event. 
-						</p>
+                        <p>With M1 Interactive, I led front-end development of a mobile-first virtual art gallery for BlizzCon's 2020 online event.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/blizzcon/videos/posters/blizzcon_art_gallery_web.jpg">
                     <source src="../../assets/project_assets/blizzcon/videos/blizzcon_art_gallery_web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/demo_pages/ai-video-wall.html">Next: Real-Time Interactive AI Visuals &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

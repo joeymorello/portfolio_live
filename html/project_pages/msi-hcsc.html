@@ -2,12 +2,88 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Henry Crown Space Center</title>
+    <title>Henry Crown Space Center, Museum of Science and Industry | Joey Morello</title>
+    <meta name="description" content="Interactive touchscreen apps and sound design for the Henry Crown Space Center at Chicago's Museum of Science and Industry, built with Unreal Engine and Vue.js.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/msi-hcsc.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Henry Crown Space Center, Museum of Science and Industry | Joey Morello">
+    <meta property="og:description" content="Interactive touchscreen apps and sound design for the Henry Crown Space Center at Chicago's Museum of Science and Industry, built with Unreal Engine and Vue.js.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/msi-hcsc.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/msi-hcsc.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Museum of Science and Industry Henry Crown Space Center">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Museum of Science and Industry Henry Crown Space Center",
+                "headline": "Henry Crown Space Center, Museum of Science and Industry",
+                "description": "Interactive touchscreen apps and sound design for the Henry Crown Space Center at Chicago's Museum of Science and Industry, built with Unreal Engine and Vue.js.",
+                "url": "https://www.joeymorello.com/html/project_pages/msi-hcsc.html",
+                "image": "https://www.joeymorello.com/assets/og/msi-hcsc.jpg",
+                "dateCreated": "2024",
+                "genre": "Museum Exhibit",
+                "locationCreated": {
+                    "@type": "Place",
+                    "name": "Chicago, Illinois"
+                },
+                "keywords": "Museum Exhibit, Unreal Engine, Vue.js, ElevenLabs, FL Studio, BrightSign",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Museum of Science and Industry Henry Crown Space Center",
+                        "item": "https://www.joeymorello.com/html/project_pages/msi-hcsc.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
@@ -21,35 +97,47 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Lead Software Developer, Sound Designer</p>
-                        <p>TOOLS:<br />Unreal Engine, vueJS, ElevenLabs, FL Studio, Brightsign</p>
-                        <br>
-                        <p>Chicago, Illinois</p>
-                        <p>2024</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Lead Software Developer, Sound Designer</dd></div>
+                            <div><dt>Tools</dt><dd>Unreal Engine, Vue.js, ElevenLabs, FL Studio, BrightSign</dd></div>
+                            <div><dt>Location</dt><dd>Chicago, Illinois</dd></div>
+                            <div><dt>Year</dt><dd>2024</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>Two interactive apps and sound design for The Henry Crown Space Center at The Museum of Science and Industry in Chicago, IL</p>
+                        <p>I developed two interactive applications and created the sound design for the Henry Crown Space Center at Chicago's Museum of Science and Industry. The work was part of <a target="_blank" rel="noopener noreferrer" href="https://www.bridgewaterstudio.net/our-work/interactive-technology-griffin-museum-of-science-and-industry">Bridgewater Studio's reimagining of the space center</a>, its first major update since 2006, delivered on a 14-month timeline.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/msi-hcsp/videos/posters/MSI_HCSC_web.jpg">
                     <source src="../../assets/project_assets/msi-hcsp/videos/MSI_HCSC_web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
-                <img src="../../assets/project_assets/msi-hcsp/images/dragon-interactive.jpg" alt="View of Dragon Spacecraft displayed at MSI" >
+                <h3>Hubble and JWST Image Compare</h3>
+                <img src="../../assets/project_assets/msi-hcsp/images/jwst-interactive.jpg" alt="JWST and Hubble image-comparison app on a touchscreen display" loading="lazy" decoding="async">
+                <p>A web app that shows the same region of space as captured by the Hubble and James Webb telescopes, side by side on a touchscreen. Visitors can compare the two images to see how JWST's infrared imaging reveals detail that Hubble cannot.</p>
 
-                <img src="../../assets/project_assets/msi-hcsp/images/jwst-interactive.jpg" alt="JWST Hubble image compare app on touchscreen display" >
+                <h3>Dragon Capsule Explorer</h3>
+                <img src="../../assets/project_assets/msi-hcsp/images/dragon-interactive.jpg" alt="SpaceX Dragon spacecraft exhibit at the Henry Crown Space Center" loading="lazy" decoding="async">
+                <p>An Unreal Engine app that sits alongside a real SpaceX Dragon capsule. The app is a photorealistic 3D model of the capsule that visitors can freely rotate, zoom, and explore. Callouts highlight different parts of the spacecraft and explain what they do.</p>
 
-                <img src="../../assets/project_assets/msi-hcsp/images/lem.jpg" alt="View of LEM training exhbit at MSI" >
+                <h3>LEM Training Exhibit Sound Design</h3>
+                <img src="../../assets/project_assets/msi-hcsp/images/lem.jpg" alt="Lunar Module (LEM) training exhibit at the Henry Crown Space Center" loading="lazy" decoding="async">
+                <p>For the LEM training exhibit, I produced an audio track that recreates astronaut communications during a Lunar Module training session. I recorded speakers reading from a script, processed the recordings through ElevenLabs, and assembled the full multi-voice sequence. I then added sound design to match the voice-communication quality of that era.</p>
+
 
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/oasis.html">Next: Sara Shakeel – Oasis 2.0 &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

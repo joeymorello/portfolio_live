@@ -2,12 +2,84 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Holographic Kiosks</title>
+    <title>Interactive Holographic Kiosks | Joey Morello</title>
+    <meta name="description" content="Two interactive holographic kiosks combining parabolic-mirror floating images, Arduino robotics and a Node.js server that keeps content, audio and lighting in sync.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/hologram.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Interactive Holographic Kiosks | Joey Morello">
+    <meta property="og:description" content="Two interactive holographic kiosks combining parabolic-mirror floating images, Arduino robotics and a Node.js server that keeps content, audio and lighting in sync.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/hologram.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/hologram.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Interactive Holographic Kiosks">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Interactive Holographic Kiosks",
+                "headline": "Interactive Holographic Kiosks",
+                "description": "Two interactive holographic kiosks combining parabolic-mirror floating images, Arduino robotics and a Node.js server that keeps content, audio and lighting in sync.",
+                "url": "https://www.joeymorello.com/html/project_pages/hologram.html",
+                "image": "https://www.joeymorello.com/assets/og/hologram.jpg",
+                "dateCreated": "2021",
+                "genre": "Holographic Kiosk",
+                "keywords": "Holographic Kiosk, JavaScript, HTML, CSS, Node.js, Arduino",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Interactive Holographic Kiosks",
+                        "item": "https://www.joeymorello.com/html/project_pages/hologram.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
@@ -21,73 +93,112 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Software Developer</p>
-                        <p>TOOLS:<br />JavaScript, HTML, CSS, NodeJs, Arduino</p>
-                        <br>
-                        <p>2021</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Software Developer</dd></div>
+                            <div><dt>Tools</dt><dd>JavaScript, HTML, CSS, Node.js, Arduino, ToF sensor</dd></div>
+                            <div><dt>Year</dt><dd>2021</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>Working for M1 Interactive, we created four holographic kiosks. For the kiosks with video and text content, I created UI overlays with HTML, CSS, and JavaScript. I also built a nodeJS server that communicated with the Arduino that controlled the robotics. The node server acted as the central hub that kept the UI content, audio, lighting, and user interaction in sync.</p>
+                        <p>With M1 Interactive, I helped build two holographic kiosks. I developed the HTML, CSS and JavaScript interface overlays for the video and text experiences, plus a Node.js server that communicated with the Arduino-controlled robotics. The server acted as the central hub, keeping on-screen content, audio, lighting and user input in sync.</p>
                     </div>
                 </div>
 
+                <section class="steps" aria-labelledby="how-it-works">
+                    <h2 class="steps__title" id="how-it-works">How It Works</h2>
+                    <ol class="steps__list">
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">+</span>
+                            <p>Each kiosk is a floating-image display. Inside is a light source: either an illuminated physical object or a backlit monitor.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">++</span>
+                            <p>A beam splitter angles that light into a large parabolic mirror pointed at the viewer. Looking into the mirror, guests see a floating image of whatever is in the light source.</p>
+                        </li>
+                        <li class="step">
+                            <span class="step__num" aria-hidden="true">+++</span>
+                            <p>All robotics are programmed with Arduino and triggered from a Node.js server, which keeps on-screen content, audio, lighting and user input in sync.</p>
+                        </li>
+                    </ol>
+                </section>
+
 				<h2>Holographic Shopping</h2>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/lfl/videos/posters/shopping-hologram_Trim.jpg">
                     <source src="../../assets/project_assets/lfl/videos/shopping-hologram_Trim.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
+                <p>This experience explores what shopping could look like on a holographic display. Inside the kiosk, a mechanical carousel holds jewelry and watches. Guests wave a hand in front of the kiosk to swipe left or right, read by a ToF sensor, and the carousel rotates to the next or previous item. Once the item is in place, a light switches on and it appears as a floating image. A monitor adds the text overlays and background imagery around it.</p>
+
 				<h2>UI Testing</h2>
 
-				<img src="../../assets/project_assets/lfl/images/ui-test.jpg" > 
+				<img src="../../assets/project_assets/lfl/images/ui-test.jpg" class="is-full" alt="Holographic shopping prototype with an interface overlay and robotic watch display" loading="lazy" decoding="async">
 
-				<img src="../../assets/project_assets/lfl/images/monitor.jpg" > 
+                <p>Without controlled lighting, you can see inside the kiosk, including the robotic carousel that holds each item. Once the lighting is set, only the lit item and the monitor content are visible.</p>
 
-                <p>The UI is rendered as a local website with reversed content on a monitor inside the kiosk. A series of flat mirrors reflects the image into a large parabolic mirror that creates a floating hologram effect.</p>
+				<img src="../../assets/project_assets/lfl/images/monitor.jpg" class="is-full" alt="Reversed interface content displayed on the monitor inside the holographic kiosk" loading="lazy" decoding="async">
+
+                <p>The monitor inside the kiosk supplies the text overlays and background imagery that surround each item. It runs a local website built in HTML, CSS and JavaScript, which the Node.js server updates as guests swipe through the carousel. Because the beam splitter and parabolic mirror flip the image on its way to the viewer, the content is rendered reversed on the monitor.</p>
 
 				<h2>Holographic Facehugger</h2>
 
-				<video controls>
+				<video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/lfl/videos/posters/Aliens_testing.jpg">
                     <source src="../../assets/project_assets/lfl/videos/Aliens_testing.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
-				<video controls>
+                <p>This experience combines the floating image with practical effects to build an immersive jump scare. When it starts, programmed LED lighting and audio begin to animate around the kiosk. Looking in, guests see a robotic facehugger moving around until it lunges forward, while an air cannon fires a fast blast of air into their face.</p>
+
+				<video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/lfl/videos/posters/alien-hologram-action.jpg">
                     <source src="../../assets/project_assets/lfl/videos/alien-hologram-action.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
-				<video controls>
+                <p>This footage also wasn't shot under controlled lighting, but it shows the facehugger appearing as a floating image.</p>
+
+                <h2>More Behind the Scenes</h2>
+
+				<video controls playsinline preload="metadata" width="720" height="414" poster="../../assets/project_assets/lfl/videos/posters/Alien_Behind_the_Scenes_Kiosk_String_Up.jpg">
                     <source src="../../assets/project_assets/lfl/videos/Alien_Behind_the_Scenes_Kiosk_String_Up.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
-                <img src="../../assets/project_assets/lfl/images/facehugger-rig.jpg" > 
+                <img src="../../assets/project_assets/lfl/images/facehugger-rig.jpg" class="is-full" alt="Robotic facehugger mechanism inside the holographic kiosk" loading="lazy" decoding="async">
 
-                <img src="../../assets/project_assets/lfl/images/alien-kiosk.jpg" > 
+                <img src="../../assets/project_assets/lfl/images/alien-kiosk.jpg" class="is-full" alt="Alien-themed holographic kiosk prototype surrounded by sculpted eggs" loading="lazy" decoding="async">
 
-                <h2>Hardware Control From The Browser</h2>
+                <h2>Hardware Control from the Browser</h2>
 
-                <video controls>
-                    <source src="../../assets/project_assets/lfl/videos/hardware-control.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                </video>
+                <div class="tall_frame" style="--poster: url(/assets/project_assets/lfl/videos/posters/hardware-control.jpg)">
+                    <video controls playsinline preload="metadata" width="606" height="1080" poster="../../assets/project_assets/lfl/videos/posters/hardware-control.jpg">
+                        <source src="../../assets/project_assets/lfl/videos/hardware-control.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                </div>
 
                 <h2>Testing Gesture Tracking</h2>
 
-                <video controls>
-                    <source src="../../assets/project_assets/lfl/videos/gesture-tracking-test.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                </video>
+                <div class="tall_frame" style="--poster: url(/assets/project_assets/lfl/videos/posters/gesture-tracking-test.jpg)">
+                    <video controls playsinline preload="metadata" width="606" height="1080" poster="../../assets/project_assets/lfl/videos/posters/gesture-tracking-test.jpg">
+                        <source src="../../assets/project_assets/lfl/videos/gesture-tracking-test.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                </div>
+
+                <p>Testing interaction solutions using the Leap Motion hand tracking controller.</p>
 
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/boeing.html">Next: Boeing Message Board &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

@@ -2,18 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fanta Web Game</title>
+    <title>Fanta #WhatTheFanta Browser Game &amp; Instagram AR Filter | Joey Morello</title>
+    <meta name="description" content="A 2D browser game built in PixiJS and an Instagram AR filter built in Spark AR for Fanta's #WhatTheFanta mystery flavor campaign.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/fanta.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Fanta #WhatTheFanta Browser Game &amp; Instagram AR Filter | Joey Morello">
+    <meta property="og:description" content="A 2D browser game built in PixiJS and an Instagram AR filter built in Spark AR for Fanta's #WhatTheFanta mystery flavor campaign.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/fanta.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/fanta.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Fanta – #WhatTheFanta Game &amp; AR Filter">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Fanta – #WhatTheFanta Game & AR Filter",
+                "headline": "Fanta #WhatTheFanta Browser Game & Instagram AR Filter",
+                "description": "A 2D browser game built in PixiJS and an Instagram AR filter built in Spark AR for Fanta's #WhatTheFanta mystery flavor campaign.",
+                "url": "https://www.joeymorello.com/html/project_pages/fanta.html",
+                "image": "https://www.joeymorello.com/assets/og/fanta.jpg",
+                "dateCreated": "2022",
+                "genre": "Web Game & AR Filter",
+                "keywords": "Web Game & AR Filter, JavaScript, PixiJS, Spark AR",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Fanta – #WhatTheFanta Game & AR Filter",
+                        "item": "https://www.joeymorello.com/html/project_pages/fanta.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>Fanta Web Game & Instagram Filter</h1>
+            <h1>Fanta – #WhatTheFanta Game &amp; AR Filter</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,18 +93,19 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Lead Software Developer</p>
-                        <p>TOOLS:<br />JavaScript, PixiJS, SparkAR</p>
-                        <br>
-                        <p>2022</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Lead Software Developer</dd></div>
+                            <div><dt>Tools</dt><dd>JavaScript, PixiJS, Spark AR</dd></div>
+                            <div><dt>Year</dt><dd>2022</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>Working for M1 Interactive, I lead the planning & development of this web based 2D game and instagram AR filter game. This was part of the WhatTheFanta Mystery Flavor campaign. The games were launched as an interactive way for customers to discover the new mystery Fanta flavor.</p>
+                        <p>With M1 Interactive, I led planning and development of a 2D browser game and an Instagram AR filter for Fanta's #WhatTheFanta mystery flavor campaign. Both gave fans an interactive way to discover the new flavor.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/fanta/videos/posters/Fanta_-_Multiverse_of_Flavor_Game.jpg">
                     <source src="../../assets/project_assets/fanta/videos/Fanta_-_Multiverse_of_Flavor_Game.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
@@ -40,9 +113,13 @@
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/doritos.html">Next: Doritos – Triangle Tracker &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

@@ -2,12 +2,84 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Rotating Monitor</title>
+    <title>Interactive Rotating Monitor, TouchDesigner Fluid Simulation | Joey Morello</title>
+    <meta name="description" content="An interactive fluid simulation designed for a display that physically rotates, built in TouchDesigner and Arduino.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/demo_pages/rotating-monitor.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Interactive Rotating Monitor, TouchDesigner Fluid Simulation | Joey Morello">
+    <meta property="og:description" content="An interactive fluid simulation designed for a display that physically rotates, built in TouchDesigner and Arduino.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/demo_pages/rotating-monitor.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/rotating-monitor.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Interactive Rotating Monitor">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Interactive Rotating Monitor",
+                "headline": "Interactive Rotating Monitor, TouchDesigner Fluid Simulation",
+                "description": "An interactive fluid simulation designed for a display that physically rotates, built in TouchDesigner and Arduino.",
+                "url": "https://www.joeymorello.com/html/demo_pages/rotating-monitor.html",
+                "image": "https://www.joeymorello.com/assets/og/rotating-monitor.jpg",
+                "dateCreated": "2024",
+                "genre": "Kinetic Display",
+                "keywords": "Kinetic Display, TouchDesigner, Arduino",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Interactive Rotating Monitor",
+                        "item": "https://www.joeymorello.com/html/demo_pages/rotating-monitor.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
@@ -21,19 +93,18 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>TOOLS:<br />TouchDesigner, Arduino</p>
-                        <br>
-                        <p>2024</p>
+                        <dl class="project_meta">
+                            <div><dt>Tools</dt><dd>TouchDesigner, Arduino</dd></div>
+                            <div><dt>Year</dt><dd>2024</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>
-                            Interactive fluid simulation on movable screens
-						</p>
+                        <p>A three-panel rotatable display with 3D visuals that respond in real time.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/demo_projects/rotating-monitor/posters/rotating-monitor-web.jpg">
                     <source src="../../assets/demo_projects/rotating-monitor/rotating-monitor-web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
@@ -41,9 +112,13 @@
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/demo_pages/floor-projection.html">Next: Interactive Floor Projection &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

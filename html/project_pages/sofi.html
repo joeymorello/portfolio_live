@@ -2,18 +2,94 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sofi Stadium Photo Experience</title>
+    <title>SoFi Stadium AR Photo Kiosk, Rams &amp; Chargers | Joey Morello</title>
+    <meta name="description" content="An AR photo kiosk at SoFi Stadium that removes the background and places fans in a huddle with their chosen Rams or Chargers players. Built in TouchDesigner with M1 Interactive.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/sofi.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="SoFi Stadium AR Photo Kiosk, Rams &amp; Chargers | Joey Morello">
+    <meta property="og:description" content="An AR photo kiosk at SoFi Stadium that removes the background and places fans in a huddle with their chosen Rams or Chargers players. Built in TouchDesigner with M1 Interactive.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/sofi.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/sofi.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="SoFi Stadium Photo Experience">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "SoFi Stadium Photo Experience",
+                "headline": "SoFi Stadium AR Photo Kiosk, Rams & Chargers",
+                "description": "An AR photo kiosk at SoFi Stadium that removes the background and places fans in a huddle with their chosen Rams or Chargers players. Built in TouchDesigner with M1 Interactive.",
+                "url": "https://www.joeymorello.com/html/project_pages/sofi.html",
+                "image": "https://www.joeymorello.com/assets/og/sofi.jpg",
+                "dateCreated": "2023",
+                "genre": "AR Photo Kiosk",
+                "locationCreated": {
+                    "@type": "Place",
+                    "name": "Inglewood, California"
+                },
+                "keywords": "AR Photo Kiosk, TouchDesigner, Python",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "SoFi Stadium Photo Experience",
+                        "item": "https://www.joeymorello.com/html/project_pages/sofi.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>Sofi Stadium Photo Experience</h1>
+            <h1>SoFi Stadium Photo Experience</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,28 +97,42 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Lead Software Developer</p>
-                        <p>TOOLS:<br />TouchDesigner, Python</p>
-                        <br>
-                        <p>Inglewood, California</p>
-                        <p>2023</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Lead Software Developer</dd></div>
+                            <div><dt>Client</dt><dd>SoFi Stadium, with M1 Interactive</dd></div>
+                            <div><dt>Tools</dt><dd>TouchDesigner, Python</dd></div>
+                            <div><dt>Location</dt><dd>Inglewood, California</dd></div>
+                            <div><dt>Year</dt><dd>2023</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p></p>
+                        <p>This is an AR photo kiosk for SoFi Stadium. Guests pick their favorite Rams or Chargers players, step in front of the kiosk, and get a photo of themselves surrounded by the players they chose.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/project_assets/sofi/videos/posters/sofi_photobooth_web.jpg">
                     <source src="../../assets/project_assets/sofi/videos/sofi_photobooth_web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
+
+                <section class="steps" aria-labelledby="how-it-works">
+                    <h2 class="steps__title" id="how-it-works">How It Works</h2>
+                    <ol class="steps__list">
+                        <li class="step">                            <p>The kiosk takes the guest's photo, removes the background, and composites them into a huddle with the selected players. Guests get their photo by scanning a QR code or entering their email at the kiosk.</p>
+                        </li>
+                    </ol>
+                </section>
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/project_pages/avondale-ar.html">Next: Avondale AR Mural &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

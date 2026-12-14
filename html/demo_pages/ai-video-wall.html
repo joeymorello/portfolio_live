@@ -2,18 +2,90 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Real-time Interactive AI Visuals</title>
+    <title>Real-Time AI Visuals with StreamDiffusion in TouchDesigner | Joey Morello</title>
+    <meta name="description" content="Real-time generative AI visuals built with StreamDiffusion in TouchDesigner, driven by a live webcam feed with automatically cycling prompts and MIDI control.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/demo_pages/ai-video-wall.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Real-Time AI Visuals with StreamDiffusion in TouchDesigner | Joey Morello">
+    <meta property="og:description" content="Real-time generative AI visuals built with StreamDiffusion in TouchDesigner, driven by a live webcam feed with automatically cycling prompts and MIDI control.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/demo_pages/ai-video-wall.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/ai-video-wall.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Real-Time Interactive AI Visuals">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Real-Time Interactive AI Visuals",
+                "headline": "Real-Time AI Visuals with StreamDiffusion in TouchDesigner",
+                "description": "Real-time generative AI visuals built with StreamDiffusion in TouchDesigner, driven by a live webcam feed with automatically cycling prompts and MIDI control.",
+                "url": "https://www.joeymorello.com/html/demo_pages/ai-video-wall.html",
+                "image": "https://www.joeymorello.com/assets/og/ai-video-wall.jpg",
+                "dateCreated": "2025",
+                "genre": "Generative AI",
+                "keywords": "Generative AI, TouchDesigner",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Real-Time Interactive AI Visuals",
+                        "item": "https://www.joeymorello.com/html/demo_pages/ai-video-wall.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>Real-time Interactive AI Visuals</h1>
+            <h1>Real-Time Interactive AI Visuals</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,19 +93,18 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>TOOLS:<br />TouchDesigner</p>
-                        <br>
-                        <p>2025</p>
+                        <dl class="project_meta">
+                            <div><dt>Tools</dt><dd>TouchDesigner</dd></div>
+                            <div><dt>Year</dt><dd>2025</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>
-							Real-time Interactive AI Visuals using StreamDiffusion. Features webcam-based user live feed compositing, automated prompt cycling, and MIDI controller programmed for quick parameter adjustments.
-						</p>
+                        <p>Real-time generative visuals built with StreamDiffusion in TouchDesigner. A live webcam feed drives the generated output, prompts cycle automatically, and a MIDI controller is mapped for quick, hands-on parameter changes.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1080" poster="../../assets/demo_projects/ai-video-wall/posters/bridgewater_studio_-_luminai_vision_wall_web.jpg">
                     <source src="../../assets/demo_projects/ai-video-wall/bridgewater_studio_-_luminai_vision_wall_web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
@@ -41,9 +112,13 @@
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/demo_pages/rotating-monitor.html">Next: Interactive Rotating Monitor &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

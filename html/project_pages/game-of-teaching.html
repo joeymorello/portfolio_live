@@ -2,18 +2,46 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ICIA - Game of Teaching</title>
+    <title>ICIA – Game of Teaching | Joey Morello</title>
+    <meta name="description" content="A board-game-themed website for Illinois Classrooms in Action, built with Gatsby and Contentful.">
+    <meta name="author" content="Joey Morello">
+    <meta name="robots" content="noindex">
+    <link rel="canonical" href="https://www.joeymorello.com/html/project_pages/game-of-teaching.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="ICIA – Game of Teaching | Joey Morello">
+    <meta property="og:description" content="A board-game-themed website for Illinois Classrooms in Action, built with Gatsby and Contentful.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/project_pages/game-of-teaching.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/home.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Joey Morello">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
 </head>
 <body>
     <div class="main_container">
 
         <div class="project_heading_container">
-            <h1>ICIA - Game of Teaching</h1>
+            <h1>ICIA – Game of Teaching</h1>
         </div>
 
         <div class="project_body_container">
@@ -21,31 +49,32 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>ROLE:<br />Web Developer & Designer</p>
-                        <p>TOOLS:<br />GatsbyJS, Contentful, HTML, Sass, Illustrator</p>
-                        <br>
-                        <p>2019</p>
+                        <dl class="project_meta">
+                            <div><dt>Role</dt><dd>Web Developer and Designer</dd></div>
+                            <div><dt>Tools</dt><dd>Gatsby, Contentful, HTML, Sass, Illustrator</dd></div>
+                            <div><dt>Year</dt><dd>2019</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>Working for Illinois Classrooms In Action, I was tasked with designing and developing a website for teachers to explore topics to help with their teaching.</p>
+                        <p>For Illinois Classrooms in Action (ICIA), I designed and built a website where educators can explore classroom topics and teaching resources.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video controls playsinline preload="metadata" width="1920" height="1032" poster="../../assets/project_assets/game-of-teaching/videos/posters/game-of-teaching.jpg">
                     <source src="../../assets/project_assets/game-of-teaching/videos/game-of-teaching.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
 
-				<p>I was asked to design the website as a board game, so I made an interactive spin wheel and card shuffle animation with HTML & CSS. The background was made in Adobe Illustrator.</p>
+				<p>The site is themed as a board game, so I built an interactive spinner and card-shuffle animation in HTML and CSS, and illustrated the background in Adobe Illustrator.</p>
 
-				<p><a href="https://cranky-hamilton-77d147.netlify.app/" target="_blank">Demo</a></p>	
+				<p><a href="https://cranky-hamilton-77d147.netlify.app/" target="_blank" rel="noopener noreferrer">View Demo</a></p>
             </div>
         </div>
     </div>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>

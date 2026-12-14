@@ -2,12 +2,84 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Virtual Performer</title>
+    <title>Virtual Performer, Real-Time Audio-Reactive Avatar | Joey Morello</title>
+    <meta name="description" content="A live-music performance system that renders a virtual avatar with real-time, audio-reactive visuals and synced LED lighting, built in TouchDesigner with Azure Kinect.">
+    <meta name="author" content="Joey Morello">
+    <link rel="canonical" href="https://www.joeymorello.com/html/demo_pages/virtual-performer.html">
+
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Joey Morello">
+    <meta property="og:title" content="Virtual Performer, Real-Time Audio-Reactive Avatar | Joey Morello">
+    <meta property="og:description" content="A live-music performance system that renders a virtual avatar with real-time, audio-reactive visuals and synced LED lighting, built in TouchDesigner with Azure Kinect.">
+    <meta property="og:url" content="https://www.joeymorello.com/html/demo_pages/virtual-performer.html">
+    <meta property="og:image" content="https://www.joeymorello.com/assets/og/virtual-performer.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Virtual Performer">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <meta name="theme-color" content="#fafafa">
 
     <link rel="stylesheet" href="../../css/global.css">
     <link rel="stylesheet" href="../../css/project_page.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5N33TMBQJ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5N33TMBQJ9');
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "CreativeWork",
+                "name": "Virtual Performer",
+                "headline": "Virtual Performer, Real-Time Audio-Reactive Avatar",
+                "description": "A live-music performance system that renders a virtual avatar with real-time, audio-reactive visuals and synced LED lighting, built in TouchDesigner with Azure Kinect.",
+                "url": "https://www.joeymorello.com/html/demo_pages/virtual-performer.html",
+                "image": "https://www.joeymorello.com/assets/og/virtual-performer.jpg",
+                "dateCreated": "2024",
+                "genre": "Live Performance",
+                "keywords": "Live Performance, TouchDesigner, Azure Kinect",
+                "creator": {
+                    "@id": "https://www.joeymorello.com/#person"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Work",
+                        "item": "https://www.joeymorello.com/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Virtual Performer",
+                        "item": "https://www.joeymorello.com/html/demo_pages/virtual-performer.html"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.joeymorello.com/#person",
+                "name": "Joey Morello",
+                "url": "https://www.joeymorello.com/"
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
     <div class="main_container">
@@ -21,19 +93,18 @@
 
                 <div class="overview_section">
                     <div class="overview_section--left">
-                        <p>TOOLS:<br />TouchDesigner, Azure Kinect</p>
-                        <br>
-                        <p>2024</p>
+                        <dl class="project_meta">
+                            <div><dt>Tools</dt><dd>TouchDesigner, Azure Kinect</dd></div>
+                            <div><dt>Year</dt><dd>2024</dd></div>
+                        </dl>
                     </div>
 
                     <div class="overview_section--right">
-                        <p>This is a performance setup I created for exploring new ways of performing live music as a virtual avatar. 
-							The system renders a digital version of the performer with real time audio reactive visuals and LED lighting.
-						</p>
+                        <p>A performance system that explores new ways to present live music through a virtual avatar. It renders a digital version of the performer with real-time, audio-reactive visuals and synchronized LED lighting.</p>
                     </div>
                 </div>
 
-                <video controls>
+                <video class="is-tall" controls playsinline preload="metadata" width="608" height="1080" poster="../../assets/demo_projects/virtual_performer/posters/virtual_performer_web.jpg">
                     <source src="../../assets/demo_projects/virtual_performer/virtual_performer_web.mp4" type="video/mp4">
                   Your browser does not support the video tag.
                 </video>
@@ -41,9 +112,13 @@
             </div>
         </div>
     </div>
+    <nav class="project_nav label" aria-label="More work">
+        <a href="/#work">&larr; All work</a>
+        <a href="/html/demo_pages/laser-curtain.html">Next: Interactive Laser Curtain &rarr;</a>
+    </nav>
 
     <canvas id="noise" class="noise"></canvas>
     <script src="../../js/noise.js"></script>
+    <script src="../../js/projectPage.js"></script>
 </body>
-<script src="../../js/projectPage.js"></script>
 </html>
