@@ -213,7 +213,18 @@
     text-underline-offset: 0.25em;
 }
 
-/* ---------- Contact ---------- */
+/* ---------- About + contact ---------- */
+.about_lead {
+    width: min(100%, 44rem);
+    margin: 0 0 var(--space-l);
+    color: var(--ink);
+    font-size: var(--text-h3);
+    font-weight: 700;
+    line-height: 1.4;
+    text-align: center;
+    text-wrap: balance;
+}
+
 .section_link {
     color: var(--ink);
     font-size: var(--text-lead);
